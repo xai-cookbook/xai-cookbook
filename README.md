@@ -2,6 +2,32 @@
 
 A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs for practical, powerful applications.
 
+## AI Agent Support
+
+In addition to notebooks, this repo includes end-to-end AI agent examples for voice interactions across web and telephony interfaces.
+
+### Supported Agent Interfaces
+
+| Interface | Path | Highlights |
+|---------|------|------------|
+| Browser Agent (WebSocket) | `voice-examples/agent/web/` | React client + interchangeable Python/Node.js backends, real-time audio streaming, transcripts, debug console |
+| Browser Agent (WebRTC) | `voice-examples/agent/webrtc/` | Low-latency WebRTC DataChannel audio, STUN/TURN support, live connection quality metrics |
+| Telephony Agent (Twilio) | `voice-examples/agent/telephony/` | Phone-call AI agent flow over Twilio Media Streams with real-time voice processing |
+
+### What These Agent Examples Demonstrate
+
+- Real-time, bidirectional audio streaming with session management.
+- Voice Activity Detection (VAD), interruption handling, and live transcripts.
+- Backend-swappable architecture (Python/Node.js in web agent examples).
+- Multi-interface deployment patterns: browser and phone-call experiences.
+
+### Start Here
+
+- [Voice Agent Overview](voice-examples/agent/README.md)
+- [Web Agent Guide](voice-examples/agent/web/README.md)
+- [WebRTC Agent Guide](voice-examples/agent/webrtc/README.md)
+- [Telephony Agent Guide](voice-examples/agent/telephony/README.md)
+
 ## How to Run the Notebooks Yourself
 
 Below are steps to run these notebooks locally with your own API key, which you can obtain over at the [xAI Console](https://console.x.ai). If you’d rather not run them, all notebook cells are preserved with outputs intact, so you can follow along just by reading.
