@@ -1,5 +1,9 @@
 # xAI Cookbooks
 
+<p align="center">
+  <img src="./logo.png" alt="Xai-Cookbook logo" width="720" />
+</p>
+
 A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs for practical, powerful applications.
 
 ## AI Agent Support
