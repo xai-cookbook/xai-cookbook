@@ -1,8 +1,21 @@
-# xAI Cookbooks
+<p align="center">
+  <img src="./logo.png" alt="xAI Cookbooks banner" width="900" />
+</p>
+
+<h1 align="center">xAI Cookbooks</h1>
 
 <p align="center">
-  <img src="./logo.png" alt="Xai-Cookbook logo" width="720" />
+  Build practical Grok applications and production-style AI agents from notebook prototypes to real-time voice experiences.
 </p>
+
+<p align="center">
+  <a href="https://x.com/xaicookbook_"><img src="https://img.shields.io/badge/X-@x__aicookbook-000000?style=flat-square&logo=x&logoColor=white" alt="X @xaicookbook_" /></a>
+  <a href="https://github.com/xai-org/xai-cookbook"><img src="https://img.shields.io/github/stars/xai-org/xai-cookbook?style=flat-square" alt="GitHub stars" /></a>
+  <a href="https://github.com/xai-org/xai-cookbook/issues"><img src="https://img.shields.io/github/issues/xai-org/xai-cookbook?style=flat-square" alt="Open issues" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-65a30d?style=flat-square" alt="MIT License" /></a>
+</p>
+
+---
 
 A collection of pragmatic, real-world examples guiding you from basic to advanced use of xAI's Grok APIs for practical, powerful applications.
 
