@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <code>Contract Address: </code>
+  <code>Contract Address: 0x5f9b850aebc7d64b438d050999c7cf22dc4d4444</code>
 </p>
 
 ---
