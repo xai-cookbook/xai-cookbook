@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <code>Contract Address : </code>
+  <code>Contract Address: </code>
 </p>
 
 ---
